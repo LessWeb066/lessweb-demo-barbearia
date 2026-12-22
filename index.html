@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barbearia Ponto Certo — Corte e barba em Camboriú/SC (demonstração)</title>
+<meta name="description" content="Página demonstrativa de barbearia: serviços e preços, barbeiros, horário, endereço e agendamento pelo WhatsApp.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2322262b'/><text x='50' y='68' font-size='54' text-anchor='middle' fill='%23f5f5f4' font-family='Arial' font-weight='bold'>P</text></svg>">
+</head>
+<body>
+<p class="demo-bar">Página de demonstração criada pela LessWeb — barbearia, preços e avaliações são exemplos fictícios.</p>
+
+<header class="header">
+  <a class="logo" href="#inicio">Ponto Certo<span>barbearia</span></a>
+  <nav class="nav" aria-label="Navegação">
+    <a href="#servicos">Serviços</a>
+    <a href="#barbeiros">Barbeiros</a>
+    <a href="#avaliacoes">Avaliações</a>
+    <a href="#contato">Contato</a>
+  </nav>
+  <a class="btn btn-whats btn-header" href="#" aria-label="Agendar pelo WhatsApp (demonstração)">Agendar horário</a>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="hero-place">Centro · Camboriú/SC</p>
+      <h1>Corte e barba com hora marcada, sem ficar esperando.</h1>
+      <p class="hero-sub">Você escolhe o serviço e o barbeiro, agenda pelo WhatsApp e chega na sua hora. Preço fechado na tabela, sem surpresa no caixa.</p>
+      <div class="hero-actions">
+        <a class="btn btn-whats" href="#">Agendar pelo WhatsApp</a>
+        <a class="btn btn-ghost" href="#servicos">Ver serviços e preços</a>
+      </div>
+      <ul class="hero-proof">
+        <li><strong>★ 4,9</strong> nas avaliações <span class="ex">(exemplo)</span></li>
+        <li>Hora marcada</li>
+        <li>Pix, cartão e dinheiro</li>
+      </ul>
+      <p class="open-status" id="openStatus" aria-live="polite"></p>
+    </div>
+    <figure class="hero-photo">
+      <img src="img/hero.jpg" alt="Barbeiro finalizando um corte na cadeira" width="900" height="675" fetchpriority="high">
+    </figure>
+  </section>
+
+  <section class="section" id="servicos">
+    <h2>Serviços e preços</h2>
+    <p class="section-sub">Todos com hora marcada. O tempo ao lado é a duração média do atendimento.</p>
+    <div class="services-grid">
+      <div class="service-group">
+        <h3>Cortes</h3>
+        <ul class="price-list">
+          <li><span>Corte social <small>40 min</small></span><strong>R$ 44,90</strong></li>
+          <li><span>Degradê / fade <small>45 min</small></span><strong>R$ 49,90</strong></li>
+          <li><span>Corte na tesoura <small>50 min</small></span><strong>R$ 54,90</strong></li>
+          <li><span>Corte infantil <small>até 12 anos · 30 min</small></span><strong>R$ 39,90</strong></li>
+          <li><span>Pezinho / acabamento <small>15 min</small></span><strong>R$ 17,90</strong></li>
+        </ul>
+      </div>
+      <div class="service-group">
+        <h3>Barba e combos</h3>
+        <ul class="price-list">
+          <li><span>Barba completa <small>toalha quente · 40 min</small></span><strong>R$ 39,90</strong></li>
+          <li><span>Barba express <small>modelagem · 25 min</small></span><strong>R$ 29,90</strong></li>
+          <li><span>Corte + barba <small>1h15</small></span><strong>R$ 74,90</strong></li>
+          <li><span>Corte + barba premium <small>toalha quente e massagem · 1h30</small></span><strong>R$ 89,90</strong></li>
+        </ul>
+      </div>
+      <div class="service-group">
+        <h3>Cuidados e química</h3>
+        <ul class="price-list">
+          <li><span>Design de sobrancelha <small>15 min</small></span><strong>R$ 19,90</strong></li>
+          <li><span>Pigmentação <small>disfarce de falhas</small></span><strong>a partir de R$ 34,90</strong></li>
+          <li><span>Luzes / reflexo <small>com corte incluso</small></span><strong>a partir de R$ 119,90</strong></li>
+          <li><span>Platinado <small>avaliação antes</small></span><strong>a partir de R$ 139,90</strong></li>
+        </ul>
+      </div>
+      <div class="service-group service-note">
+        <h3>Não sabe qual escolher?</h3>
+        <p>Chama no WhatsApp e manda uma foto de referência. A gente indica o serviço certo pro seu cabelo antes de você marcar — sem empurrar serviço que você não precisa.</p>
+        <a class="btn btn-whats" href="#">Tirar dúvida no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <h2>Como funciona</h2>
+    <ol class="steps">
+      <li><strong>1. Escolha o serviço</strong><p>Corte, barba ou combo. Preço e duração estão na tabela aqui da página.</p></li>
+      <li><strong>2. Chame no WhatsApp</strong><p>Diga o dia e o horário que prefere. Respondemos com os horários livres.</p></li>
+      <li><strong>3. Chegue na sua hora</strong><p>Sem fila e sem espera. Pagamento no atendimento: Pix, cartão ou dinheiro.</p></li>
+    </ol>
+  </section>
+
+  <section class="section" id="barbeiros">
+    <h2>Quem vai te atender</h2>
+    <p class="section-sub">Você pode pedir sempre o mesmo barbeiro no agendamento.</p>
+    <div class="barbers">
+      <article class="barber"><span class="avatar" aria-hidden="true">R</span><h3>Rafael</h3><p>Degradê e cortes modernos. Atende de terça a sábado.</p></article>
+      <article class="barber"><span class="avatar" aria-hidden="true">D</span><h3>Diego</h3><p>Corte social, tesoura e barba clássica na navalha.</p></article>
+      <article class="barber"><span class="avatar" aria-hidden="true">M</span><h3>Matheus</h3><p>Química: luzes, reflexo e platinado. Corte infantil também.</p></article>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <h2>A barbearia</h2>
+    <div class="gallery">
+      <img src="img/ambiente.jpg" alt="Interior de barbearia com cadeiras e espelhos" loading="lazy" width="700" height="525">
+      <img src="img/barba.jpg" alt="Barbeiro aparando a barba de um cliente" loading="lazy" width="700" height="525">
+      <img src="img/ferramentas.jpg" alt="Ferramentas de barbeiro sobre a bancada" loading="lazy" width="700" height="525">
+      <img src="img/acabamento.jpg" alt="Cliente recebendo acabamento no corte" loading="lazy" width="700" height="525">
+    </div>
+    <p class="photo-note">Fotos ilustrativas de banco de imagens — numa página real entram as fotos do seu espaço e dos seus cortes.</p>
+  </section>
+
+  <section class="section" id="avaliacoes">
+    <h2>O que os clientes dizem <span class="ex">(exemplos)</span></h2>
+    <div class="reviews">
+      <blockquote><p>“Agendei pelo WhatsApp, cheguei e já sentei na cadeira. Degradê ficou do jeito que eu pedi.”</p><cite>— Cliente exemplo 1 ★★★★★</cite></blockquote>
+      <blockquote><p>“Preço da tabela é o preço que paguei. Barba com toalha quente vale cada centavo.”</p><cite>— Cliente exemplo 2 ★★★★★</cite></blockquote>
+      <blockquote><p>“Levo meu filho pra cortar aqui, paciência total com criança. Recomendo.”</p><cite>— Cliente exemplo 3 ★★★★★</cite></blockquote>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="contato">
+    <h2>Horário e endereço</h2>
+    <div class="info-grid">
+      <div>
+        <h3>Horário de atendimento</h3>
+        <ul class="hours">
+          <li><span>Segunda a sexta</span><strong>9h às 19h</strong></li>
+          <li><span>Sábado</span><strong>8h às 17h</strong></li>
+          <li><span>Domingo</span><strong>Fechado</strong></li>
+        </ul>
+        <p class="open-status" id="openStatus2" aria-live="polite"></p>
+      </div>
+      <div>
+        <h3>Onde fica</h3>
+        <p>Rua Exemplo, 123 — Centro<br>Camboriú/SC <span class="ex">(endereço fictício)</span></p>
+        <p><a href="https://www.google.com/maps/search/?api=1&query=Centro+Cambori%C3%BA+SC" target="_blank" rel="noopener">Como chegar no Google Maps →</a></p>
+        <p>Estacionamento na rua e bicicletário na porta.</p>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <p>WhatsApp: (47) 90000-0000 <span class="ex">(fictício)</span><br>Instagram: @barbearia.exemplo</p>
+        <a class="btn btn-whats" href="#">Agendar pelo WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Dúvidas frequentes</h2>
+    <div class="faq">
+      <details><summary>Preciso agendar ou posso chegar na hora?</summary><p>Atendemos com hora marcada pra você não esperar. Se tiver horário livre no dia, encaixamos — chama no WhatsApp pra confirmar.</p></details>
+      <details><summary>Quais as formas de pagamento?</summary><p>Pix, cartão de crédito e débito e dinheiro, sem taxa extra no cartão.</p></details>
+      <details><summary>Posso remarcar?</summary><p>Pode, sem custo, avisando pelo WhatsApp com pelo menos 2 horas de antecedência.</p></details>
+      <details><summary>Vocês cortam cabelo de criança?</summary><p>Sim, corte infantil até 12 anos, com cadeira e paciência pra criança ficar tranquila.</p></details>
+    </div>
+  </section>
+
+  <section class="cta-final">
+    <h2>Bora deixar o visual em dia?</h2>
+    <p>Escolha o serviço, chame no WhatsApp e garanta seu horário.</p>
+    <a class="btn btn-whats btn-big" href="#">Agendar pelo WhatsApp</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <p><strong>Ponto Certo Barbearia</strong> · Centro, Camboriú/SC · Seg–Sex 9h–19h · Sáb 8h–17h</p>
+  <p class="footer-demo">Página de demonstração da LessWeb. Barbearia, equipe, preços, endereço e avaliações são fictícios, só pra mostrar como ficaria a página do seu negócio.</p>
+</footer>
+
+<a class="whats-float" href="#" aria-label="Agendar pelo WhatsApp (demonstração)">
+  <svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.4 7L5 29l7.3-1.9c1.2.6 2.4.9 3.7.9 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.2 0-2.3-.3-3.4-.9l-.2-.1-4.3 1.1 1.2-4.2-.2-.2c-.7-1.1-1-2.3-1-3.6C8.1 11 11.6 7.5 16 7.5s7.9 3.5 7.9 7.9-3.5 9.3-7.9 9.3zm4.3-6.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-2.3-1.1-3.8-3.2-4-3.4-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5c-.1-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1 0-.2-.2-.3-.4-.4z"/></svg>
+</a>
+<script src="script.js"></script>
+</body>
+</html>
