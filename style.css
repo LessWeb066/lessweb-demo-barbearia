@@ -156,3 +156,13 @@ a{color:inherit}
   .gallery{grid-template-columns:1fr 1fr}
   .hero-actions .btn{flex:1}
 }
+
+/* Swiper gallery */
+.gallery-swiper{margin-top:1.5rem;width:100%;max-width:100%}
+.gallery-swiper .swiper-slide{min-width:0}
+.gallery-swiper img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.gallery-swiper .swiper-pagination-bullet{background:var(--text);opacity:.45}
+.gallery-swiper .swiper-pagination-bullet-active{opacity:1;background:var(--whats)}
+.gallery-swiper .swiper-button-prev,.gallery-swiper .swiper-button-next{color:#fff;width:2.4rem;height:2.4rem;border-radius:50%;background:rgba(0,0,0,.45)}
+.gallery-swiper .swiper-button-prev:after,.gallery-swiper .swiper-button-next:after{font-size:1rem;font-weight:700}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

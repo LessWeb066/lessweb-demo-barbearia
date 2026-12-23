@@ -26,3 +26,40 @@
     el.innerHTML = '<span class="dot"></span>' + label;
   });
 })();
+
+// Lenis rolagem suave + GSAP ScrollTrigger + Swiper
+(function(){
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var lenis = null;
+  if (!reduced && typeof Lenis !== 'undefined') {
+    lenis = new Lenis({ duration: 1.1, smoothWheel: true });
+    function raf(t){ lenis.raf(t); requestAnimationFrame(raf); }
+    requestAnimationFrame(raf);
+    document.querySelectorAll('a[href^="#"]').forEach(function(a){
+      a.addEventListener('click', function(e){
+        var id=a.getAttribute('href'); if(id.length<2) return;
+        var el=document.querySelector(id); if(!el) return;
+        e.preventDefault(); lenis.scrollTo(el,{offset:-70});
+      });
+    });
+  }
+  if (typeof Swiper !== 'undefined') {
+    new Swiper('.gallery-swiper', {
+      loop:true, speed:600, spaceBetween:0, grabCursor:true,
+      autoplay: reduced ? false : { delay:3500, disableOnInteraction:false },
+      pagination:{ el:'.swiper-pagination', clickable:true },
+      navigation:{ nextEl:'.swiper-button-next', prevEl:'.swiper-button-prev' },
+      breakpoints:{ 820:{ slidesPerView:2, spaceBetween:16 } }
+    });
+  }
+  if (!reduced && typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
+    gsap.registerPlugin(ScrollTrigger);
+    if (lenis) lenis.on('scroll', ScrollTrigger.update);
+    gsap.from('.hero-text > *', {y:24, opacity:0, duration:.7, stagger:.08, ease:'power2.out'});
+    gsap.from('.hero-photo', {y:30, opacity:0, duration:.8, delay:.2, ease:'power2.out'});
+    gsap.utils.toArray('.section, .cta-final').forEach(function(sec){
+      gsap.from(sec.children, {y:28, opacity:0, duration:.65, stagger:.07, ease:'power2.out',
+        scrollTrigger:{ trigger:sec, start:'top 85%', once:true }});
+    });
+  }
+})();
