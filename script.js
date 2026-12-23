@@ -43,12 +43,14 @@
       });
     });
   }
-  if (typeof Swiper !== 'undefined') {
-    new Swiper('.gallery-swiper', {
-      loop:true, speed:600, spaceBetween:0, grabCursor:true,
-      autoplay: reduced ? false : { delay:3500, disableOnInteraction:false },
-      pagination:{ el:'.swiper-pagination', clickable:true },
-      navigation:{ nextEl:'.swiper-button-next', prevEl:'.swiper-button-prev' },
+  var galleryEl = document.querySelector('.gallery-swiper');
+  if (galleryEl && typeof Swiper !== 'undefined' && !galleryEl.swiper) {
+    new Swiper(galleryEl, {
+      loop:true, speed:600, slidesPerView:1, spaceBetween:0, grabCursor:true,
+      observer:true, observeParents:true, resizeObserver:true,
+      autoplay: reduced ? false : { delay:3500, disableOnInteraction:true },
+      pagination:{ el:galleryEl.querySelector('.swiper-pagination'), clickable:true },
+      navigation:{ nextEl:galleryEl.querySelector('.swiper-button-next'), prevEl:galleryEl.querySelector('.swiper-button-prev') },
       breakpoints:{ 820:{ slidesPerView:2, spaceBetween:16 } }
     });
   }
